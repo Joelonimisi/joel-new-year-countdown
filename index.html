@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joel wishes you a Happy New Year — Countdown to 2027</title>
+<meta name="description" content="Joel wishes everyone a happy countdown. Watch the clock strike midnight in Lagos and welcome 2027 — your best year yet.">
+<meta name="theme-color" content="#0b1026">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Joel wishes you a Happy New Year 🎆">
+<meta property="og:description" content="Countdown to 2027, Lagos time. Welcome to your best year yet.">
+<meta property="og:image" content="https://joel-new-year-countdown.vercel.app/photos/photo-14.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Joel wishes you a Happy New Year 🎆">
+<meta name="twitter:description" content="Countdown to 2027, Lagos time. Welcome to your best year yet.">
+<meta name="twitter:image" content="https://joel-new-year-countdown.vercel.app/photos/photo-14.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b1026'/%3E%3Cg stroke='%23f5c451' stroke-width='6' stroke-linecap='round'%3E%3Cpath d='M50 50 L50 14'/%3E%3Cpath d='M50 50 L76 26'/%3E%3Cpath d='M50 50 L86 50'/%3E%3Cpath d='M50 50 L76 74'/%3E%3Cpath d='M50 50 L50 86'/%3E%3Cpath d='M50 50 L24 74'/%3E%3Cpath d='M50 50 L14 50'/%3E%3Cpath d='M50 50 L24 26'/%3E%3C/g%3E%3Ccircle cx='50' cy='50' r='7' fill='%23fff3d6'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="photos/photo-01.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="slides" aria-hidden="false">
+    <img class="slide is-active" id="slide-a" src="photos/photo-01.jpg" alt="Four young Black friends celebrating outdoors, laughing together">
+    <img class="slide" id="slide-b" src="" alt="" aria-hidden="true">
+  </div>
+  <div class="shade" aria-hidden="true"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <div class="hero-inner">
+    <p class="eyebrow" id="eyebrow">Joel wishes everyone a happy countdown</p>
+    <h1 class="headline" id="headline">Welcome to <span class="gold" id="rotator">the new year</span></h1>
+    <p class="rotating-sub" id="rotating-sub" hidden>Welcome to <span class="gold" id="rotator-sub">your best year yet</span></p>
+    <p class="wish" id="wish" hidden>2027 is here. May it bring you health, peace, open doors and joy that stays. Thank you for counting down with me.</p>
+
+    <div class="countdown" id="countdown" role="timer" aria-label="Time remaining until midnight, Lagos time">
+      <div class="unit" id="unit-days" hidden><span class="num" id="cd-days">0</span><span class="label">days</span></div>
+      <div class="unit"><span class="num" id="cd-hours">--</span><span class="label">hours</span></div>
+      <div class="unit"><span class="num" id="cd-minutes">--</span><span class="label">minutes</span></div>
+      <div class="unit"><span class="num" id="cd-seconds">--</span><span class="label">seconds</span></div>
+    </div>
+    <p class="tz" id="tz">until midnight · Lagos time (WAT)</p>
+
+    <div class="actions">
+      <a class="btn btn-gold" id="share-whatsapp" href="https://wa.me/?text=Joel%20wishes%20you%20a%20Happy%20New%20Year" target="_blank" rel="noopener">Share on WhatsApp</a>
+      <button class="btn btn-ghost" id="copy-link" type="button">Copy link</button>
+    </div>
+    <p class="hint">Tap anywhere for fireworks</p>
+  </div>
+</header>
+
+<main>
+  <section class="note" aria-labelledby="note-title">
+    <h2 id="note-title">A small wish, before the year turns</h2>
+    <p>Wherever you are reading this — at home with family, out with friends, or quietly on your own — I hope the year ahead is gentle with you and generous to you. Good health. Peace of mind. Answered prayers. Favour everywhere you go.</p>
+    <p>When the clock hits midnight in Lagos, this page celebrates with you. The big fireworks run from 10pm to 1am WAT.</p>
+    <p class="sign">With love, Joel</p>
+  </section>
+</main>
+
+<footer>
+  <p>With love, Joel · Countdown to 1 January 2027, Lagos time (WAT)</p>
+  <p class="credits">Launch photos: <a href="PHOTO-CREDITS.md">Pexels credits</a> — Joel's own photos coming soon.</p>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
